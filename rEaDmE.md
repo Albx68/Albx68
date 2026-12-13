@@ -5,14 +5,10 @@
 ## About Me
 
 - 🐸 Albert Yumnam
-- 💻 Software/AI Engineer
-- 📖 Actively Learning
-- 💖 Codes fun stuff, does fun things
-- ✨ Based
-- 😎 Cool guy, you'll like him 
-- 🤖 Interested in System Design
-- 📊 Data Visualization, SVG & animation
-- 💍 Smart Ring
+- 💻 Senior Software Engineer · Backend & Voice AI
+- 🎙️ Building real-time voice AI systems in Python
+- 📊 Data visualization, SVG & animation
+- 💼 Open to backend and AI roles
 
 ## Portfolio
 Check out my work on [alby-beta.vercel.app](https://alby-beta.vercel.app).
